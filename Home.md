@@ -3,7 +3,7 @@ Welcome to the AU-IIOT wiki!
 This is a how-to guide for setting up a Distributive Manufacturing Network at your organization. 
 
 Table of Contents:
-1. Materials Required
+1. [Required Materials](https://github.com/bhargavCSSE/AU-IIOT/wiki/Required-Materials)
 2. Setting Up Sensors
 3. Connecting Network
 4. Milling Operations
