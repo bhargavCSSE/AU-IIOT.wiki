@@ -8,7 +8,7 @@ Table of Contents:
 3. [Connecting Network](https://github.com/bhargavCSSE/AU-IIOT/wiki/Connecting-Network)
 4. [Milling Operations](https://github.com/bhargavCSSE/AU-IIOT/wiki/Milling-Operations)
 5. [Collecting Data](https://github.com/bhargavCSSE/AU-IIOT/wiki/Collecting-Data)
-6. Understanding Data
+6. [Understanding Data](https://github.com/bhargavCSSE/AU-IIOT/wiki/Understanding-Data)
 
 
 
